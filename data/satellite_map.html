@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b21d77fdbfa593886baebc460f530ff2 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_b21d77fdbfa593886baebc460f530ff2" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b21d77fdbfa593886baebc460f530ff2 = L.map(
+                "map_b21d77fdbfa593886baebc460f530ff2",
+                {
+                    center: [40.990162, 29.023881],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 9,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_b21d77fdbfa593886baebc460f530ff2);
+
+            
+
+        
+    
+            var tile_layer_df7d9c91c924bc5ef85a7d44e7616aea = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri World Imagery",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_df7d9c91c924bc5ef85a7d44e7616aea.addTo(map_b21d77fdbfa593886baebc460f530ff2);
+        
+    
+            var tile_layer_fea3765c8340331e7e93bf1bd24ea9ff = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_fea3765c8340331e7e93bf1bd24ea9ff.addTo(map_b21d77fdbfa593886baebc460f530ff2);
+        
+    
+            var poly_line_9fda2a82d8d5fb38894f005a59c235e5 = L.polyline(
+                [[41.0082, 28.9784], [41.008075, 28.973715], [41.009998, 28.978005], [41.011412, 28.975921], [41.008547, 28.979392], [41.012524, 28.983312], [41.008539, 28.986904], [41.007301, 28.991291], [41.008582, 28.989909], [41.005261, 28.989779], [41.00312, 28.992052], [41.001304, 28.993788], [41.003308, 28.998592], [41.003993, 28.997224], [41.005679, 29.00049], [41.004032, 28.998344], [41.00156, 28.998247], [41.005491, 28.998068], [41.004593, 28.9984], [41.002144, 28.994641], [41.007089, 28.989691], [41.005744, 28.994272], [41.007884, 28.99556], [41.005435, 28.999817], [41.002008, 28.996126], [41.003596, 28.995375], [40.998654, 28.994685], [41.001618, 28.992863], [41.001836, 28.995759], [40.997512, 28.992293], [41.001004, 28.996853], [41.003643, 28.995106], [41.005293, 28.993176], [41.001114, 28.994558], [41.004686, 28.998751], [41.0031, 29.001787], [41.00168, 29.002055], [41.004559, 29.004682], [41.00116, 29.004434], [41.003428, 28.999959], [41.005083, 28.996334], [41.004052, 28.995987], [41.005265, 28.991954], [41.006396, 28.990888], [41.008872, 28.991617], [41.013468, 28.986822], [41.017707, 28.987544], [41.016815, 28.986468], [41.013743, 28.985985], [41.011977, 28.987694], [41.013519, 28.987637], [41.015445, 28.988508], [41.018688, 28.984862], [41.019149, 28.98725], [41.021172, 28.988395], [41.023984, 28.986325], [41.022809, 28.98969], [41.023164, 28.984908], [41.019831, 28.988896], [41.024514, 28.984728], [41.019933, 28.986853], [41.024746, 28.987736], [41.025841, 28.982945], [41.024409, 28.986058], [41.023471, 28.988751], [41.023389, 28.985891], [41.019047, 28.985513], [41.014802, 28.98151], [41.018815, 28.978535], [41.021605, 28.977429], [41.017548, 28.97671], [41.012852, 28.974853], [41.011721, 28.974268], [41.011041, 28.971021], [41.011895, 28.970472], [41.013299, 28.968786], [41.015411, 28.967956], [41.016361, 28.966249], [41.011461, 28.962939], [41.012375, 28.965063], [41.011104, 28.966965], [41.013357, 28.969771], [41.015282, 28.972513], [41.014602, 28.977421], [41.01619, 28.974473], [41.013595, 28.977347], [41.010471, 28.980383], [41.009532, 28.983183], [41.006487, 28.985077], [41.006998, 28.985947], [41.006968, 28.986168], [41.006433, 28.98841], [41.009403, 28.987229], [41.010408, 28.991441], [41.015104, 28.99332], [41.012759, 28.996403], [41.01699, 28.999741], [41.018368, 28.997419], [41.014348, 28.997225], [41.011488, 28.999253], [41.010086, 28.995409], [41.007997, 28.995251], [41.01274, 28.998874], [41.007837, 28.996515], [41.005652, 28.991672], [41.000728, 28.993347], [41.003737, 28.994829], [41.001441, 28.993481], [40.99764, 28.9903], [41.000094, 28.994695], [41.004017, 28.9982], [41.003686, 28.993683], [40.998829, 28.994549], [40.997008, 28.997991], [40.99524, 29.000218], [40.992953, 28.995739], [40.995698, 28.998466], [40.993148, 28.999814], [40.996805, 28.994886], [40.995027, 28.994495], [40.995896, 28.992384], [40.997983, 28.994563], [41.002613, 28.993759], [41.000446, 28.99779], [41.004236, 28.999745], [41.001633, 28.998015], [41.005711, 29.001244], [41.007033, 28.996479], [41.003364, 28.996454], [41.005989, 28.9921], [41.003387, 28.995558], [40.998616, 28.994273], [40.997826, 28.998473], [40.99335, 28.995771], [40.996791, 28.993164], [40.999907, 28.994141], [41.000589, 28.990101], [40.998263, 28.993364], [40.998312, 28.993286], [40.998549, 28.99192], [40.994573, 28.993404], [40.98982, 28.998213], [40.993343, 29.002607], [40.997086, 29.00395], [40.999801, 29.005042], [41.002495, 29.006213], [40.999153, 29.006253], [41.001326, 29.00983], [41.002075, 29.011192], [40.999065, 29.015311], [40.999549, 29.016228], [40.999306, 29.012577], [40.995579, 29.011079], [40.997751, 29.010289], [40.996603, 29.013456], [41.00122, 29.018252], [40.997327, 29.021919], [40.993512, 29.02671], [40.989709, 29.023809], [40.993742, 29.025525], [40.997092, 29.027461], [40.999971, 29.031979], [40.999122, 29.027335], [40.997572, 29.031937], [40.996896, 29.036876], [40.993104, 29.036448], [40.998056, 29.039927], [40.995575, 29.042666], [40.99272, 29.038488], [40.996373, 29.041154], [40.992204, 29.039246], [40.994536, 29.037655], [40.994841, 29.033825], [40.990513, 29.033369], [40.987188, 29.031313], [40.985213, 29.027314], [40.990162, 29.023881]],
+                {"bubblingMouseEvents": true, "color": "#38bdf8", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#38bdf8", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.95, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_b21d77fdbfa593886baebc460f530ff2);
+        
+    
+            poly_line_9fda2a82d8d5fb38894f005a59c235e5.bindTooltip(
+                `<div>
+                     Uydu hareket izi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_e2cde0d4da114e03bb046d5b7108f24e = L.marker(
+                [40.990162, 29.023881],
+                {
+}
+            ).addTo(map_b21d77fdbfa593886baebc460f530ff2);
+        
+    
+            var div_icon_2d67582e9515e7b12b1b117a24ec58fe = L.divIcon({
+  "html": "\n                \u003cdiv style=\"\n                    font-size:26px;\n                    color:#38bdf8;\n                    text-shadow:0 0 10px #38bdf8;\n                    transform: rotate(35deg);\n                \"\u003e\n                    \ud83d\udef0\n                \u003c/div\u003e\n                ",
+  "className": "empty",
+});
+        
+    
+        var popup_6239c02ca00d3eab982dc7652552efbd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9e0c85d9c59741c8b55f764142b5c518 = $(`<div id="html_9e0c85d9c59741c8b55f764142b5c518" style="width: 100.0%; height: 100.0%;"><b>ANKA-1</b><br>Latitude: 40.990162<br>Longitude: 29.023881<br>Altitude: 540 km<br>Speed: 7.65 km/s</div>`)[0];
+                popup_6239c02ca00d3eab982dc7652552efbd.setContent(html_9e0c85d9c59741c8b55f764142b5c518);
+            
+        
+
+        marker_e2cde0d4da114e03bb046d5b7108f24e.bindPopup(popup_6239c02ca00d3eab982dc7652552efbd)
+        ;
+
+        
+    
+    
+            marker_e2cde0d4da114e03bb046d5b7108f24e.bindTooltip(
+                `<div>
+                     ANKA-1 Uydu Konumu
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e2cde0d4da114e03bb046d5b7108f24e.setIcon(div_icon_2d67582e9515e7b12b1b117a24ec58fe);
+            
+    
+            var marker_3ffb824b14a7edf9c88a74d1f35f4313 = L.marker(
+                [41.0082, 28.9784],
+                {
+}
+            ).addTo(map_b21d77fdbfa593886baebc460f530ff2);
+        
+    
+            var icon_a97656e5875e073f8b59db737e03f557 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_40f97a80bf45c78f3bc9406088fbe241 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a020dc95d87a4163d5403ad85843012b = $(`<div id="html_a020dc95d87a4163d5403ad85843012b" style="width: 100.0%; height: 100.0%;"><b>Yer İstasyonu</b><br>İstanbul</div>`)[0];
+                popup_40f97a80bf45c78f3bc9406088fbe241.setContent(html_a020dc95d87a4163d5403ad85843012b);
+            
+        
+
+        marker_3ffb824b14a7edf9c88a74d1f35f4313.bindPopup(popup_40f97a80bf45c78f3bc9406088fbe241)
+        ;
+
+        
+    
+    
+            marker_3ffb824b14a7edf9c88a74d1f35f4313.bindTooltip(
+                `<div>
+                     Yer İstasyonu
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3ffb824b14a7edf9c88a74d1f35f4313.setIcon(icon_a97656e5875e073f8b59db737e03f557);
+            
+    
+            var layer_control_63a50394f643db20668e99ea2389318d_layers = {
+                base_layers : {
+                    "Uydu G\u00f6r\u00fcnt\u00fcs\u00fc" : tile_layer_df7d9c91c924bc5ef85a7d44e7616aea,
+                    "OpenStreetMap" : tile_layer_fea3765c8340331e7e93bf1bd24ea9ff,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_63a50394f643db20668e99ea2389318d = L.control.layers(
+                layer_control_63a50394f643db20668e99ea2389318d_layers.base_layers,
+                layer_control_63a50394f643db20668e99ea2389318d_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_b21d77fdbfa593886baebc460f530ff2);
+
+        
+</script>
+</html>

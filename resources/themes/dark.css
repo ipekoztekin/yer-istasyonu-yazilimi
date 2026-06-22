@@ -1,0 +1,18 @@
+QMainWindow, QWidget {
+    background-color: #020617;
+    color: white;
+    font-family: "Segoe UI";
+}
+
+QPushButton {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    border: 1px solid #1e3a5f;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+QPushButton:hover {
+    background-color: #1e293b;
+    color: #38bdf8;
+}
