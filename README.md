@@ -6,7 +6,7 @@ Modern, modüler ve gerçek zamanlı çalışan model uydu yer istasyonu yazıl�
 
 ##  Proje Hakkında
 
-ANKA Ground Station, Teknofest Model Uydu Yarışması kapsamında geliştirilen, uçuş sırasında gelen telemetri verilerini gerçek zamanlı olarak izleyen, analiz eden ve operatöre güvenli karar desteği sağlayan masaüstü yer istasyonu yazılımıdır.
+Anka ZENITH-GM Ground Station, Teknofest Model Uydu Yarışması kapsamında geliştirilen, uçuş sırasında gelen telemetri verilerini gerçek zamanlı olarak izleyen, analiz eden ve operatöre güvenli karar desteği sağlayan masaüstü yer istasyonu yazılımıdır.
 
 Yazılım Python dili ile geliştirilmiş olup PyQt5 tabanlı modern bir kullanıcı arayüzüne sahiptir.
 
